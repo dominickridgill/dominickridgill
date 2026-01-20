@@ -1,16 +1,21 @@
-## Hi there 👋
+## 👋 Hi, I'm Dominick Ridgill
 
-<!--
-**dominickridgill/dominickridgill** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer / Systems Engineer with 7+ years of experience building and automating enterprise systems in public and regulated environments.
 
-Here are some ideas to get you started:
+### 🔧 Technical Focus
+- Python, C#, SQL, Bash, PowerShell
+- Linux (RHEL), Microsoft Azure
+- Systems automation, monitoring, and integrations
+- Secure, compliance-driven environments
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📁 Selected Projects
+This GitHub contains academic and personal projects demonstrating:
+- Algorithms and data structures
+- Machine learning and data analysis
+- Automation and scripting
+- Secure software development practices
+
+> ⚠️ Note: Repositories do not contain proprietary, confidential, or employer-owned code.
+
+### 📫 Contact
+- LinkedIn: https://linkedin.com/in/dominick-ridgill
